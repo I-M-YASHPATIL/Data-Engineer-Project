@@ -1,7 +1,7 @@
 import pandas as pd
 from sqlalchemy import create_engine
 
-engine = create_engine("postgresql://ecommerce_user:ecommerce_pass@localhost:5432/ecommerce_dw")
+engine = create_engine("postgresql://ecommerce_user:ecommerce_pass@localhost:5433/ecommerce_dw")
 
 df = pd.read_sql('SELECT * FROM silver.transactions', engine)
 
